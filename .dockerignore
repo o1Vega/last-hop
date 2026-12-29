@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-single
+.env
+.env.*
+server/.env
+server/data
+tests
+test-data
+.git
+*.log
+.DS_Store
+last-hop-preview_3.html

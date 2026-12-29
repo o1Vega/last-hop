@@ -1,0 +1,22 @@
+# Зависимости
+node_modules/
+
+# Сборка
+dist/
+dist-single/
+
+# Секреты и локальные настройки.
+# В репозиторий попадают только шаблоны: .env.example и server/.env.example
+# (в них нет ключей, только плейсхолдеры).
+.env
+.env.*
+!.env.example
+!server/.env.example
+
+# Данные рантайма сервера (решения аналитиков, json под отпечатками файлов)
+server/data/
+
+# Временные файлы и логи
+*.log
+npm-debug.log*
+.DS_Store
